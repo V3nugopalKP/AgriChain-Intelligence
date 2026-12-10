@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.env.*
+
+# Dataset
+data/documents/
+data/processed/
+
+# Vector database
+vector_store/
+
+# Model files
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
