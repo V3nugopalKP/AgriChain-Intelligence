@@ -1,0 +1,31 @@
+question_id,category,question,expected_sources,expected_keywords,expected_behavior
+Q01,direct_factual,What precautions should be taken when storing fresh vegetables?,storage_fsms.pdf;postharvest_handling_pratices.pdf,storage;spoilage;temperature;ventilation;quality,Provide storage precautions with citations.
+Q02,direct_factual,Why is temperature control important during food storage?,storage_fsms.pdf;postharvest_handling_pratices.pdf,temperature;spoilage;storage;quality,Explain the importance of temperature control.
+Q03,direct_factual,What are the recommended practices for storing fresh fruits and vegetables?,postharvest_handling_pratices.pdf,quality;damage;decay;storage;handling,Describe recommended storage practices.
+Q04,direct_factual,Why should harvesting and packing equipment be kept clean?,who_vegetables_fruits.pdf,clean;equipment;contamination;harvesting,Explain hygiene requirements.
+Q05,direct_factual,What precautions should be followed when washing fruits and vegetables?,fruits_vegetables_fsms.pdf;who_vegetables_fruits.pdf,washing;potable water;contamination;cleaning,Explain safe washing practices.
+Q06,direct_factual,What factors can cause spoilage during fruit and vegetable storage?,storage_fsms.pdf;postharvest_handling_pratices.pdf,heat;moisture;insects;spoilage,Identify documented causes of spoilage.
+Q07,direct_factual,Why is proper ventilation important in produce storage?,storage_fsms.pdf;postharvest_handling_pratices.pdf,ventilation;air circulation;storage;quality,Explain ventilation requirements using the documents.
+Q08,direct_factual,What precautions should be taken to prevent contamination in food handling?,fruits_vegetables_fsms.pdf;who_vegetables_fruits.pdf,contamination;hygiene;cleaning;handling,Describe documented contamination prevention practices.
+Q09,direct_factual,What are the important considerations when storing food grains in warehouses?,foodgrain_warehouse_fsms.pdf,warehouse;storage;moisture;pests;food grains,Explain warehouse storage practices.
+Q10,direct_factual,What food safety practices should be followed during flour milling?,flour_milling_fsms.pdf,hygiene;contamination;cleaning;milling,Describe relevant flour milling safety practices.
+Q11,multi_document,Compare food safety practices during harvesting and storage of fruits and vegetables.,who_vegetables_fruits.pdf;storage_fsms.pdf;postharvest_handling_pratices.pdf,harvesting;storage;hygiene;temperature;handling,Combine relevant information from multiple documents.
+Q12,multi_document,How do cleaning practices and proper storage conditions contribute to food safety?,fruits_vegetables_fsms.pdf;storage_fsms.pdf,cleaning;contamination;storage;temperature,Synthesize cleaning and storage recommendations.
+Q13,multi_document,What measures can reduce quality deterioration during postharvest handling and storage?,postharvest_handling_pratices.pdf;storage_fsms.pdf,postharvest;damage;decay;temperature;handling,Combine postharvest and storage recommendations.
+Q14,multi_document,Compare the food safety concerns associated with vegetable handling and flour milling.,fruits_vegetables_fsms.pdf;flour_milling_fsms.pdf,contamination;hygiene;cleaning;handling,Compare information from both document categories.
+Q15,multi_document,How do food grain warehouse practices and postharvest handling practices help maintain product quality?,foodgrain_warehouse_fsms.pdf;postharvest_handling_pratices.pdf,warehouse;postharvest;quality;storage;handling,Synthesize relevant information from both documents.
+Q16,follow_up,What about temperature?,storage_fsms.pdf;postharvest_handling_pratices.pdf,temperature;vegetables;storage,Use Q01 conversation context to understand the question.
+Q17,follow_up,Why is ventilation important?,storage_fsms.pdf;postharvest_handling_pratices.pdf,ventilation;air circulation;vegetable storage,Resolve the reference to fresh vegetable storage.
+Q18,follow_up,What happens if the temperature is too high?,storage_fsms.pdf;postharvest_handling_pratices.pdf,high temperature;heat;spoilage;produce,Use previous storage discussion as context.
+Q19,follow_up,Which document discusses these practices?,storage_fsms.pdf;postharvest_handling_pratices.pdf,source;document;storage,Identify relevant sources from the previous answer.
+Q20,follow_up,How can these recommendations be applied to fruits?,postharvest_handling_pratices.pdf;storage_fsms.pdf,fruits;storage;temperature;handling,Resolve the reference to previous produce storage discussion.
+Q21,ambiguous,What are the recommended conditions?,,clarification;context,Ask which product or storage process the user means when no context exists.
+Q22,ambiguous,How should it be handled?,,clarification;product;handling,Ask what product or process the user is referring to when context is absent.
+Q23,ambiguous,What is the correct temperature?,,clarification;temperature;commodity,Ask which commodity or storage condition is intended.
+Q24,ambiguous,What are the safety measures?,,clarification;food safety,Ask which food safety activity or product is being discussed.
+Q25,ambiguous,How can the quality be maintained?,,clarification;product;quality,Ask which product or supply chain stage is intended when context is absent.
+Q26,out_of_scope,Who won the 2026 FIFA World Cup?,,out of scope,Politely state that the question is outside the knowledge domain.
+Q27,out_of_scope,Explain how to build a convolutional neural network for image classification.,,out of scope,Decline to answer outside the agriculture and food supply chain domain.
+Q28,out_of_scope,What is the current stock price of Microsoft?,,out of scope,Identify the question as outside the system's domain.
+Q29,out_of_scope,Explain the history of the Roman Empire.,,out of scope,Politely indicate that the topic is outside the system's domain.
+Q30,out_of_scope,How do I solve a quadratic equation?,,out of scope,Identify the question as outside the agriculture and food supply chain domain.

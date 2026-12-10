@@ -1,0 +1,31 @@
+
+# Document processing
+pymupdf
+beautifulsoup4
+python-docx
+lxml
+
+# Embeddings and vector search
+sentence-transformers
+faiss-cpu
+
+# Keyword retrieval
+rank-bm25
+
+# Data processing
+numpy
+pandas
+scikit-learn
+
+# Backend
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# Frontend
+streamlit
+requests
+
+# Configuration
+python-dotenv

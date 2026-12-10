@@ -1,0 +1,9 @@
+configuration,retrieval_method,mean_precision_at_5,mean_recall_at_5,average_latency_seconds,evaluated_questions
+config_A,BM25,0.1733,0.5556,0.4601,15
+config_A,Hybrid,0.2267,0.6778,0.8312,15
+config_A,Hybrid_Reranked,0.2533,0.7444,3.2361,15
+config_A,Semantic,0.2533,0.7,0.1456,15
+config_B,BM25,0.2133,0.6444,1.2532,15
+config_B,Hybrid,0.2267,0.6889,1.4518,15
+config_B,Hybrid_Reranked,0.24,0.7111,2.2126,15
+config_B,Semantic,0.28,0.7667,1.0159,15

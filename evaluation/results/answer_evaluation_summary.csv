@@ -1,0 +1,2 @@
+configuration,retrieval_method,evaluated_questions,average_correctness,average_faithfulness,average_citation_accuracy,average_generation_latency,average_total_latency
+config_B,Semantic,15,4.0,5.0,0.5166666666666667,50.826670573333104,51.4451755533332
