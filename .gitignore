@@ -7,8 +7,6 @@ venv/
 .env.*
 
 # Dataset
-data/documents/
-data/processed/
 
 # Vector database
 vector_store/
@@ -36,9 +34,7 @@ __pycache__/
 # Environment variables
 .env
 
-# Dataset
-data/documents/
-data/processed/
+
 
 # Vector database
 vector_store/
