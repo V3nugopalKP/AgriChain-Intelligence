@@ -347,7 +347,7 @@ Interactive API documentation is available at `/docs`.
 
 The complete technical report for AgriChain Intelligence is available here:
 
-[View Final Year Project Report (PDF)](docs/report/Final_Report.pdf)
+[View Final Year Project Report (PDF)](docs/report/Final_Report.pdf.pdf)
 
 ## Acknowledgement
 
