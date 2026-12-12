@@ -167,6 +167,8 @@ Four retrieval methods were evaluated under both chunking configurations, result
 
 ## Project Structure
 
+## Project Structure
+
 ```text
 AgriChain-Intelligence/
 │
@@ -199,6 +201,13 @@ AgriChain-Intelligence/
 │
 ├── docs/
 │   ├── architecture/
+│   │   └── system_architecture.png
+│   │
+│   ├── assignment/
+│   │
+│   ├── report/
+│   │   └── AgriChain_Intelligence_Final_Report.pdf
+│   │
 │   └── screenshots/
 │
 ├── app.py
@@ -207,6 +216,13 @@ AgriChain-Intelligence/
 ├── SETUP_GUIDE.md
 └── ADDING_NEW_PDF.md
 ```
+
+**Documentation folders:**
+
+- `architecture/` – System architecture diagram.
+- `assignment/` – Internship assignment materials.
+- `report/` – Final technical project report.
+- `screenshots/` – Application and evaluation screenshots.
 
 ## Installation and Setup
 
