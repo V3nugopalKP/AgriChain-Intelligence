@@ -12,7 +12,7 @@ Install the following before running the project:
 ## 2. Clone the Repository
 
 ```bash
-git clone <https://github.com/V3nugopalKP/AgriChain-Intelligence>
+git clone https://github.com/V3nugopalKP/AgriChain-Intelligence
 cd AgriChain-Intelligence
 ```
 
