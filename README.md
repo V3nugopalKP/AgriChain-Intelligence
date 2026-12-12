@@ -343,6 +343,12 @@ Interactive API documentation is available at `/docs`.
 - [Setup Guide](SETUP_GUIDE.md)
 - [Adding New PDF Documents](ADDING_NEW_PDF.md)
 
+- ## Final Year Project Report
+
+The complete technical report for AgriChain Intelligence is available here:
+
+[View Final Year Project Report (PDF)](docs/report/Final_Report.pdf)
+
 ## Acknowledgement
 
 Developed as part of the **Farm to Plate – Vidya Internship** assignment.
